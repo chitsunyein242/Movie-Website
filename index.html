@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+
+<body>
+    <!-- Header  Start-->
+    <header>
+
+        <a href="#">
+            <h2>FLIMHUB.<span>mov</span></h2>
+        </a>
+        
+        <ul>
+            <li><i class="bx bx-cog" id="setting-toggle"></i></li>
+            <a href="#" id="toggle-btn">
+                <li id="toggle-icon"><i class="bx bx-sun"></i></li>
+            </a>
+            
+        </ul>
+
+    </header>
+
+    <div class="setting-box">
+        <img src="image/1.jpeg" alt="">
+        <img src="image/2.jpg" alt="">
+        <img src="image/3.jpg" alt="">
+        <img src="image/4.jpg" alt="">
+        <img src="image/5.jpg" alt="">
+        <img src="image/6.jpg" alt="">
+    </div>
+
+    <!-- Header End -->
+
+    <main>
+        <!-- Image Landing Start  -->
+        <section id="landing">
+            <img src="image/1.jpeg" alt="" class="landing-image">
+            <div class="hover-box"></div>
+
+            <div class="search">
+                <h1>Search Movie Here</h1>
+                <input type="text" placeholder="Search By Movie Name" id="search">
+            </div>
+        </section>
+        <!-- Image Landing End  -->
+
+        <section id="popular">
+            <h1>Popular Movie</h1>
+            <div class="movie-container">                
+            </div>
+        </section>
+    </main>
+
+    <!-- scroll Top  -->
+    <div class="scroll-top"><i class="bx bx-chevrons-up"></i></div>
+
+    <!-- loader -->
+
+    <div class="loader">
+        <div class="load-child">
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
+
