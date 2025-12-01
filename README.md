@@ -23,4 +23,9 @@ This website allows users to browse movies, view details, search for titles, and
 
 •	API – Fetch movie data dynamically
 
+## 🔗 Live Demo
+[👉 Click here to use Movie App](https://chitsunyein242.github.io/Movie-Website/)
+
+
+
 
